@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+websockets
+anthropic
+openai
+openai-whisper
+pyttsx3
+sounddevice
+numpy
+scipy
+chromadb
+python-dotenv
+pillow
+pyautogui
